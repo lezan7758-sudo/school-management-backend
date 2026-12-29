@@ -1,0 +1,20 @@
+school-backend/
+├── app/
+│   ├── __init__.py
+│   ├── main.py                 # FastAPI entrypoint
+│   ├── config.py               # Pydantic Settings (env vars)
+│   ├── database.py             # Async engine + session
+│   ├── models.py               # SQLAlchemy ORM models
+│   ├── schemas.py              # Pydantic request/response schemas
+│   ├── security.py             # JWT creation/validation, hashing
+│   ├── dependencies.py         # get_current_user, require_role
+│   └── routers/
+│       ├── auth.py
+│       ├── student.py
+│       ├── lecturer.py
+│       ├── finance.py
+│       ├── admin.py
+│       └── parent.py
+├── pyproject.toml              # Dependencies & Vercel config
+├── .env.example
+└── README.md
